@@ -1,0 +1,62 @@
+/* Useful Media Library */
+.uml-checked { margin-left: 10px; color: #50575e; font-size: 13px; vertical-align: middle; }
+
+/* Badges */
+.uml-badge { display: inline-block; padding: 2px 8px; border-radius: 3px; font-size: 12px; line-height: 1.5; font-weight: 600; background: #50575e; color: #fff; }
+.uml-badge.is-live { background: #0a4b78; }
+.uml-badge.is-old { background: #fbe3bd; color: #5c3a00; }
+
+/* Thumbnail grid */
+.uml-tile .uml-badge { position: absolute; top: 8px; left: 8px; z-index: 2; pointer-events: none; }
+.uml-tile .uml-dup { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 4px 8px; background: rgba(29, 35, 39, .82); color: #fff; font-size: 12px; pointer-events: none; }
+.uml-tile .attachment-preview .filename { display: none; }
+.wp-core-ui .attachment.uml-tile::after { content: none; } /* The name is under the thumbnail instead. */
+.uml-tile .uml-cap { display: block; height: 40px; padding: 6px 2px 2px; overflow: hidden; font-size: 13px; line-height: 20px; text-align: left; }
+.uml-tile .uml-name, .uml-tile .uml-seen { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.uml-tile .uml-name { font-weight: 600; color: #1d2327; }
+.uml-tile .uml-seen { color: #50575e; }
+
+/* List view */
+.fixed .column-uml_where { width: 28%; }
+.fixed .column-uml_seen { width: 11%; }
+.fixed .column-uml_status { width: 13%; }
+.uml-sub, .uml-type { color: #50575e; font-size: 13px; }
+
+/* Panel */
+@media (min-width: 901px) {
+	.edit-attachment-frame .attachment-media-view { width: 42%; }
+	.edit-attachment-frame .attachment-info { width: 58%; }
+}
+.uml-panel { font-size: 13px; line-height: 1.5; color: #2c3338; }
+.edit-attachment-frame .uml-panel { margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #dcdcde; }
+.uml-panel section { margin: 0 0 20px; }
+.uml-panel h3, .uml-dialog h3 { margin: 0 0 6px; padding: 0; font-size: 15px; line-height: 1.4; color: #1d2327; }
+.uml-panel p { margin: 0 0 8px; }
+.uml-panel .uml-list, .uml-dialog ul { margin: 0; padding: 0; list-style: none; }
+.uml-panel .uml-list li { display: flex; flex-wrap: wrap; gap: 2px 16px; margin: 0; padding: 9px 0; border-top: 1px solid #e2e4e7; }
+.uml-what { flex: 1 1 240px; min-width: 0; overflow-wrap: anywhere; }
+.uml-what strong, .uml-what span { display: block; }
+.uml-what span { color: #50575e; }
+.uml-who { flex: 0 0 110px; }
+.uml-go { flex: 0 0 76px; text-align: right; }
+.uml-go a + a { margin-left: 12px; }
+.uml-panel .uml-swap { padding: 16px 18px; border: 1px solid #a7c9e6; border-radius: 3px; background: #f0f6fc; }
+.uml-note { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin: 0 0 20px; padding: 10px 14px; border: 1px solid #a7c9e6; border-radius: 3px; background: #f0f6fc; }
+.uml-why { color: #50575e; }
+
+/* Replace */
+.uml-dialog { box-sizing: border-box; width: min(700px, calc(100vw - 32px)); max-height: calc(100vh - 48px); padding: 0; border: 0; border-radius: 4px; color: #2c3338; font-size: 14px; line-height: 1.5; }
+.uml-dialog::backdrop { background: rgba(0, 0, 0, .7); }
+.uml-dialog h2 { margin: 0; padding: 18px 24px; border-bottom: 1px solid #dcdcde; font-size: 20px; line-height: 1.3; overflow-wrap: anywhere; }
+.uml-body { padding: 20px 24px 8px; }
+.uml-body h3 { margin-top: 20px; }
+.uml-body h3:first-child { margin-top: 0; }
+.uml-new { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 14px; border: 1px solid #c3c4c7; border-radius: 3px; overflow-wrap: anywhere; }
+.uml-ticks label { display: flex; gap: 8px; align-items: flex-start; padding: 5px 0; }
+.uml-ticks input[type="checkbox"] { margin: 3px 0 0; flex: none; }
+.uml-ticks label > span > * { display: block; }
+.uml-ticks label > span > span { color: #50575e; }
+.uml-dialog .uml-same li { margin: 0 0 4px; }
+.uml-info { padding: 10px 14px; border: 1px solid #a7c9e6; border-radius: 3px; background: #f0f6fc; }
+.uml-err { color: #a02222; }
+.uml-foot { position: sticky; bottom: 0; display: flex; justify-content: flex-end; gap: 10px; padding: 14px 24px; border-top: 1px solid #dcdcde; background: #fff; }
